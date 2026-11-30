@@ -21,8 +21,9 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 -->
 
 
-## Scène #1 : Conducteur
+## Scène #1 : Jeu
 
+### Conducteur
 ![](./img/conducteur.png)
 ![](./img/physiqueconducteur.png)
 
@@ -45,7 +46,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | -------------- | ---------------------- | ------------------------------------- | ------------------------------- | ------------------------------- |
 | Écrire         |  Le mot correspondant  |  Feedback de clavier sur l'interface  |  Ding quand le mot est correct  |  La voiture continue à avancer  |
 
-## Scène #2 : Tireur 1
+### Tireur 1
 
 ![](./img/tireur.png)
 ![](./img/physiquetireur1.png)
@@ -58,8 +59,8 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 **Ce que l’interacteur entend :**
 - Le son de la voiture.
-- Le son des voitures de police
-- La sirène de la voiture de police
+- Le son des voitures de police.
+- La sirène de la voiture de police.
 - Le son des tirs de balles.
 
 ### Tableau des automatisations
@@ -76,7 +77,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 
 
-## Scène #3 : Tireur 2
+### Tireur 2
 
 ![](./img/tireur.png)
 ![](./img/physiquetireur2.png)
@@ -106,7 +107,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | Tirer           |  Sur les cibles       |  La voiture de police correspondante s'arrête / explose  |  Son de tir et son de toucher la voiture si touché  |  La voiture du joueur continue à avancer  |
 
 
-## Scène #4 : Support
+### Support
 
 ![](./img/physiquesupport.png)
 
@@ -122,6 +123,12 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | Déclenchement | Effet visuel | Effet sonore | Effet interactif |
 | ------------- | ------------ | ------------ | ---------------- |
 |               |              |              |                  |
+
+### Tableau des actions
+| Verbe d’action      | Condition / contexte                  | Effet visuel                                             | Effet sonore                                                                                | Effet interactif                                   |
+| ------------------- | ------------------------------------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------- |
+| Déposer soin        |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les PVs du joueur correspondant augmentent        |
+| Déposer munitions   |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les munitions du joueur correspondant augmentent  |
 
 ## Scène #4 : Menu principal
 
