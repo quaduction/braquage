@@ -35,9 +35,10 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 - Le ding lorsque le mot écrit est correct.
 
 ### Tableau des automatisations
-| Déclenchement                            | Effet visuel                                                   | Effet sonore                                                    | Effet interactif                                                                               |
-| ---------------------------------------- | -------------------------------------------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| Passage du temps / vitesse de la voiture | De nouveaux mots apparaiisent sur l'écran de plus en plus vite | Le son de voiture devient plus fort, correspondant à la vitesse | Les mots disponibles à écrire doivent être complétés plus rapidement pour maintenir la vitesse |
+| Déclenchement                            | Effet visuel                                                   | Effet sonore                                                     | Effet interactif                                                                               |
+| ---------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Passage du temps / vitesse de la voiture | De nouveaux mots apparaiisent sur l'écran de plus en plus vite | Le son de voiture devient plus fort, correspondant à la vitesse  | Les mots disponibles à écrire doivent être complétés plus rapidement pour maintenir la vitesse |
+| Vie basse (moins de 20pv)                | Bordure d'écran clignote rouge                                 | Ambiance stressante                                              | Envoie l'information au support                                                                |
 
 ### Tableau des actions
 | Verbe d’action | Condition / contexte   | Effet visuel                          | Effet sonore                    | Effet interactif                |
@@ -62,14 +63,16 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 - Le son des tirs de balles.
 
 ### Tableau des automatisations
-| Déclenchement | Effet visuel                                          | Effet sonore                 | Effet interactif                                 |
-| ------------- | ----------------------------------------------------- | ---------------------------- | ------------------------------------------------ |
-| Temps         | Un véhicule ennemi monte au niveau du véhicule joueur | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé |
+| Déclenchement              | Effet visuel                                          | Effet sonore                 | Effet interactif                                 |
+| -------------------------- | ----------------------------------------------------- | ---------------------------- | ------------------------------------------------ |
+| Temps                      | Un véhicule ennemi monte au niveau du véhicule joueur | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé |
+| Vie basse (moins de 20pv)  | Bordure d'écran clignote rouge                        | Ambiance stressante          | Envoie l'information au support                  |
 
 ### Tableau des actions
 | Verbe d’action | Condition / contexte   | Effet visuel                                             | Effet sonore                                        | Effet interactif                          |
 | -------------- | ---------------------- | -------------------------------------------------------- | --------------------------------------------------- | ----------------------------------------- |
 | Tirer          |  Sur les cibles        |  La voiture de police correspondante s'arrête / explose  |  Son de tir et son de toucher la voiture si touché  |  La voiture du joueur continue à avancer  |
+
 
 
 
@@ -91,9 +94,10 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 - Le son des tirs de balles.
 
 ### Tableau des automatisations
-| Déclenchement  | Effet visuel                                         | Effet sonore                 | Effet interactif                                 |
-| -------------- | ------------------------------------------------------ | ---------------------------- | ------------------------------------------------ |
-| Temps          | Un véhicule ennemi monte au niveau du véhicule joueur  | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé |
+| Déclenchement              | Effet visuel                                           | Effet sonore                 | Effet interactif                                  |
+| -------------------------- | ------------------------------------------------------ | ---------------------------- | ------------------------------------------------- |
+| Temps                      | Un véhicule ennemi monte au niveau du véhicule joueur  | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé  |
+| Vie basse (moins de 20pv)  | Bordure d'écran clignote rouge                         | Ambiance stressante          | Envoie l'information au support                   |
 
 
 ### Tableau des actions
