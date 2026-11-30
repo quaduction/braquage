@@ -89,14 +89,18 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 - Le son des tirs de balles.
 
 ### Tableau des automatisations
-| Déclenchement | Effet visuel                                          | Effet sonore                 | Effet interactif                                 |
-| ------------- | ----------------------------------------------------- | ---------------------------- | ------------------------------------------------ |
-| Temps         | Un véhicule ennemi monte au niveau du véhicule joueur | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé |
+| Déclenchement               | Effet visuel                                         | Effet sonore                 | Effet interactif                                 |
+| ------------------------- | ------------------------------------------------------ | ---------------------------- | ------------------------------------------------ |
+| Temps                     | Un véhicule ennemi monte au niveau du véhicule joueur  | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé |
+| Vie basse (moins de 20pv) | Bordure d'écran clignote rouge  | Ambiance stressante  |                              |
 
 ### Tableau des actions
-| Verbe d’action | Condition / contexte   | Effet visuel                                             | Effet sonore                                        | Effet interactif                          |
-| -------------- | ---------------------- | -------------------------------------------------------- | --------------------------------------------------- | ----------------------------------------- |
-| Tirer          |  Sur les cibles        |  La voiture de police correspondante s'arrête / explose  |  Son de tir et son de toucher la voiture si touché  |  La voiture du joueur continue à avancer  |
+| Verbe d’action   | Condition / contexte    | Effet visuel                                             | Effet sonore                                        | Effet interactif                          |
+| ---------------- | ----------------------- | -------------------------------------------------------- | --------------------------------------------------- | ----------------------------------------- |
+| Tirer            |  Sur les cibles         |  La voiture de police correspondante s'arrête / explose  |  Son de tir et son de toucher la voiture si touché  |  La voiture du joueur continue à avancer  |
+| Écrire           |  Le mot correspondant   |  Feedback de clavier sur l'interface                     |  Ding quand le mot est correct                      |  La voiture continue à avancer            |
+| Boutons menu     |  Appuyer sur un bouton  |  Le bouton devient plus foncé                            |  Un tic                                             |  Une transition à un autre menu           |
+| Ressource basse  |  Ressource faible       |  La ressource se grissent                                |  Un bruit d'alarme                                  |  On peut ajouter des ressources           |
 
 ## Scène #4 : Support
 
