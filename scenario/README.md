@@ -60,9 +60,9 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 - Le son des tirs de balles.
 
 ### Tableau des automatisations
-| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
-| ------------- | ------------ | ------------ | ---------------- |
-|               |              |              |                  |
+| Déclenchement | Effet visuel                                          | Effet sonore                 | Effet interactif                                 |
+| ------------- | ----------------------------------------------------- | ---------------------------- | ------------------------------------------------ |
+| Temps         | Un véhicule ennemi monte au niveau du véhicule joueur | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé |
 
 ### Tableau des actions
 | Verbe d’action | Condition / contexte   | Effet visuel                                             | Effet sonore                                        | Effet interactif                          |
@@ -86,9 +86,9 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 - Le son des tirs de balles.
 
 ### Tableau des automatisations
-| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
-| ------------- | ------------ | ------------ | ---------------- |
-|               |              |              |                  |
+| Déclenchement | Effet visuel                                          | Effet sonore                 | Effet interactif                                 |
+| ------------- | ----------------------------------------------------- | ---------------------------- | ------------------------------------------------ |
+| Temps         | Un véhicule ennemi monte au niveau du véhicule joueur | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé |
 
 ### Tableau des actions
 | Verbe d’action | Condition / contexte   | Effet visuel                                             | Effet sonore                                        | Effet interactif                          |
