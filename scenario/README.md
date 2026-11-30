@@ -20,8 +20,28 @@ Retour visuel et sensoriel
 Le scénarimage doit inclure des annotations ou des visuels montrant les réponses visuelles, sonores ou tactiles à chaque interaction. Cela peut inclure des changements d’éclairage, des transitions vidéo, ou des effets sonores qui réagissent aux actions de l’utilisateur.
 -->
 
+## Scène #1 : Menu principal
 
-## Scène #1 : Jeu
+![](./img/menuprincipal.png)
+
+**Ce que l’interacteur voit :**
+- Un menu avec un deux boutons centrés au milieu, jouer et quitter
+
+**Ce que l’interacteur entend :**
+- Une musique d'ambiance engageante
+
+### Tableau des automatisations
+| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
+| ------------- | ------------ | ------------ | ---------------- |
+|               |              |              |                  |
+
+### Tableau des actions
+| Verbe d’action   | Condition / contexte    | Effet visuel                    | Effet sonore   | Effet interactif                 |
+| ---------------- | ----------------------- | ------------------------------- | -------------- | -------------------------------- |
+| Boutons menu     |  Appuyer sur un bouton  |  Le bouton devient plus foncé   |  Un tic        |  Une transition à un autre menu  |
+
+
+## Scène #2 : Jeu
 
 ### Conducteur
 ![](./img/conducteur.png)
@@ -129,23 +149,3 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | ------------------- | ------------------------------------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------- |
 | Déposer soin        |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les PVs du joueur correspondant augmentent        |
 | Déposer munitions   |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les munitions du joueur correspondant augmentent  |
-
-## Scène #4 : Menu principal
-
-![](./img/menuprincipal.png)
-
-**Ce que l’interacteur voit :**
-- Un menu avec un deux boutons centrés au milieu, jouer et quitter
-
-**Ce que l’interacteur entend :**
-- Une musique d'ambiance engageante
-
-### Tableau des automatisations
-| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
-| ------------- | ------------ | ------------ | ---------------- |
-|               |              |              |                  |
-
-### Tableau des actions
-| Verbe d’action   | Condition / contexte    | Effet visuel                    | Effet sonore   | Effet interactif                 |
-| ---------------- | ----------------------- | ------------------------------- | -------------- | -------------------------------- |
-| Boutons menu     |  Appuyer sur un bouton  |  Le bouton devient plus foncé   |  Un tic        |  Une transition à un autre menu  |
