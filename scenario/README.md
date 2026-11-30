@@ -41,8 +41,6 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | Boutons menu     |  Appuyer sur un bouton  |  Le bouton devient plus foncé   |  Un tic        |  Une transition à un autre menu  |
 
 
-## Scène #2 : Jeu
-
 ### Conducteur
 ![](./img/conducteur.png)
 ![](./img/physiqueconducteur.png)
@@ -58,6 +56,8 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 #### Tableau des automatisations
 | Déclenchement                            | Effet visuel                                                   | Effet sonore                                                     | Effet interactif                                                                               |
 | ---------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Pv atteint 0                             | Une fênetre surgissante indiquant une mort                     | Ambiance triste                                                  | Bouton Rejouer                                                                                 |
+| Temps atteint                            | Une fênetre surgissante indiquant une victoire                 | Ambiance heureuse                                                | Bouton Rejouer                                                                                 |
 | Passage du temps / vitesse de la voiture | De nouveaux mots apparaiisent sur l'écran de plus en plus vite | Le son de voiture devient plus fort, correspondant à la vitesse  | Les mots disponibles à écrire doivent être complétés plus rapidement pour maintenir la vitesse |
 | Vie basse (moins de 20pv)                | Bordure d'écran clignote rouge                                 | Ambiance stressante                                              | Envoie l'information au support                                                                |
 
@@ -69,7 +69,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 ### Tireurs
 
 ![](./img/tireur.png)
-![](./img/physiquetireur.png)
+![](./img/physiquetireur1.png)
 
 **Ce que l’interacteur voit :**
 - Son arme (en réel, pointeur).
@@ -88,13 +88,24 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | -------------------------- | ----------------------------------------------------- | ---------------------------- | ------------------------------------------------ |
 | Temps                      | Un véhicule ennemi monte au niveau du véhicule joueur | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé |
 | Vie basse (moins de 20pv)  | Bordure d'écran clignote rouge                        | Ambiance stressante          | Envoie l'information au support                  |
+| Pv atteint 0               | Une fênetre surgissante indiquant une mort            | Ambiance triste              |           |
+| Temps atteint              | Une fênetre surgissante indiquant une victoire        | Ambiance heureuse            |      |
 
 #### Tableau des actions
 | Verbe d’action | Condition / contexte   | Effet visuel                                             | Effet sonore                                        | Effet interactif                          |
 | -------------- | ---------------------- | -------------------------------------------------------- | --------------------------------------------------- | ----------------------------------------- |
 | Tirer          |  Sur les cibles        |  La voiture de police correspondante s'arrête / explose  |  Son de tir et son de toucher la voiture si touché  |  La voiture du joueur continue à avancer  |
 
+<<<<<<< HEAD
 Le tireur 2 dispose de la même scène que le tireur 1 de l'autre côté.
+=======
+
+### Tableau des actions
+| Verbe d’action  | Condition / contexte  | Effet visuel                                             | Effet sonore                                        | Effet interactif                          |
+| --------------- | --------------------- | -------------------------------------------------------- | --------------------------------------------------- | ----------------------------------------- |
+| Tirer           |  Sur les cibles       |  La voiture de police correspondante s'arrête / explose  |  Son de tir et son de toucher la voiture si touché  |  La voiture du joueur continue à avancer  |
+
+>>>>>>> 4b63ea8 (Mise en page refaite)
 
 ### Support
 
@@ -114,7 +125,12 @@ Le tireur 2 dispose de la même scène que le tireur 1 de l'autre côté.
 |               |              |              |                  |
 
 #### Tableau des actions
-| Verbe d’action             | Condition / contexte                  | Effet visuel                                             | Effet sonore                                                                                | Effet interactif                                   |
-| -------------------------- | ------------------------------------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------- |
-| Déposer soin (objet)       |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les PVs du joueur correspondant augmentent        |
-| Déposer munitions (objet)  |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les munitions du joueur correspondant augmentent  |
+| Verbe d’action      | Condition / contexte                  | Effet visuel                                             | Effet sonore                                                                                | Effet interactif                                   |
+| ------------------- | ------------------------------------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------- |
+| Déposer soin        |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les PVs du joueur correspondant augmentent        |
+<<<<<<< HEAD
+| Déposer munitions   |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les munitions du joueur correspondant augmentent  |
+=======
+| Déposer munitions   |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les munitions du joueur correspondant augmentent  |
+
+>>>>>>> 4b63ea8 (Mise en page refaite)
