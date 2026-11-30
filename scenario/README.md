@@ -94,38 +94,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | -------------- | ---------------------- | -------------------------------------------------------- | --------------------------------------------------- | ----------------------------------------- |
 | Tirer          |  Sur les cibles        |  La voiture de police correspondante s'arrête / explose  |  Son de tir et son de toucher la voiture si touché  |  La voiture du joueur continue à avancer  |
 
-
-
-
-### Tireur 2
-
-![](./img/tireur.png)
-![](./img/physiquetireur2.png)
-
-**Ce que l’interacteur voit :**
-- Son arme (en réel, pointeur).
-- La projection avec l'interface (pv, munitions) et la route.
-- La route de côté (vue siège passager) dans la projection.
-- Les voitures de police (ennemis) dans la projection.
-
-**Ce que l’interacteur entend :**
-- Le son de la voiture.
-- Le son des voitures de police
-- La sirène de la voiture de police
-- Le son des tirs de balles.
-
-### Tableau des automatisations
-| Déclenchement              | Effet visuel                                           | Effet sonore                 | Effet interactif                                  |
-| -------------------------- | ------------------------------------------------------ | ---------------------------- | ------------------------------------------------- |
-| Temps                      | Un véhicule ennemi monte au niveau du véhicule joueur  | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé  |
-| Vie basse (moins de 20pv)  | Bordure d'écran clignote rouge                         | Ambiance stressante          | Envoie l'information au support                   |
-
-
-### Tableau des actions
-| Verbe d’action  | Condition / contexte  | Effet visuel                                             | Effet sonore                                        | Effet interactif                          |
-| --------------- | --------------------- | -------------------------------------------------------- | --------------------------------------------------- | ----------------------------------------- |
-| Tirer           |  Sur les cibles       |  La voiture de police correspondante s'arrête / explose  |  Son de tir et son de toucher la voiture si touché  |  La voiture du joueur continue à avancer  |
-
+Le tireur 2 dispose de la même scène que le tireur 1 de l'autre côté.
 
 ### Support
 
