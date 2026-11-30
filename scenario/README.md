@@ -45,7 +45,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #2 : Tireur 1
 
-![]()
+![](./img/tireur.png)
 
 **Ce que l’interacteur voit :**
 - Son arme (en réel, pointeur).
@@ -71,7 +71,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #3 : Tireur 2
 
-![]()
+![](./img/tireur.png)
 
 **Ce que l’interacteur voit :**
 - Son arme (en réel, pointeur).
