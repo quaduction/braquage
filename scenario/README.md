@@ -132,7 +132,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #4 : Menu principal
 
-![](./img/physiquesupport.png)
+![](./img/menuprincipal.png)
 
 **Ce que l’interacteur voit :**
 - Un menu avec un deux boutons centrés au milieu, jouer et quitter
