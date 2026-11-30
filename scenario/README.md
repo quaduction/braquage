@@ -97,7 +97,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #4 : Support
 
-![]()
+![](./img/physiquesupport.png)
 
 **Ce que l’interacteur voit :**
 - Les tables des autres joueurs avec capteurs
