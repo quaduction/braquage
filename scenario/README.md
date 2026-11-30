@@ -66,7 +66,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | -------------- | ---------------------- | ------------------------------------- | ------------------------------- | ------------------------------- |
 | Écrire         |  Le mot correspondant  |  Feedback de clavier sur l'interface  |  Ding quand le mot est correct  |  La voiture continue à avancer  |
 
-### Tireur 1
+### Tireurs
 
 ![](./img/tireur.png)
 ![](./img/physiquetireur.png)
