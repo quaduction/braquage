@@ -34,9 +34,9 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 - Le ding lorsque le mot écrit est correct.
 
 ### Tableau des automatisations
-| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
-| ------------- | ------------ | ------------ | ---------------- |
-|               |              |              |                  |
+| Déclenchement                            | Effet visuel                                                   | Effet sonore                                                    | Effet interactif                                                                               |
+| ---------------------------------------- | -------------------------------------------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Passage du temps / vitesse de la voiture | De nouveaux mots apparaiisent sur l'écran de plus en plus vite | Le son de voiture devient plus fort, correspondant à la vitesse | Les mots disponibles à écrire doivent être complétés plus rapidement pour maintenir la vitesse |
 
 ### Tableau des actions
 | Verbe d’action | Condition / contexte   | Effet visuel                          | Effet sonore                    | Effet interactif                |
