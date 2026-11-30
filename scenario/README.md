@@ -20,9 +20,30 @@ Retour visuel et sensoriel
 Le scénarimage doit inclure des annotations ou des visuels montrant les réponses visuelles, sonores ou tactiles à chaque interaction. Cela peut inclure des changements d’éclairage, des transitions vidéo, ou des effets sonores qui réagissent aux actions de l’utilisateur.
 -->
 
+## Scène #1 : Menu principal
 
-## Scène #1 : Conducteur
+![](./img/menuprincipal.png)
 
+**Ce que l’interacteur voit :**
+- Un menu avec un deux boutons centrés au milieu, jouer et quitter
+
+**Ce que l’interacteur entend :**
+- Une musique d'ambiance engageante
+
+#### Tableau des automatisations
+| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
+| ------------- | ------------ | ------------ | ---------------- |
+|               |              |              |                  |
+
+#### Tableau des actions
+| Verbe d’action   | Condition / contexte    | Effet visuel                    | Effet sonore   | Effet interactif                 |
+| ---------------- | ----------------------- | ------------------------------- | -------------- | -------------------------------- |
+| Boutons menu     |  Appuyer sur un bouton  |  Le bouton devient plus foncé   |  Un tic        |  Une transition à un autre menu  |
+
+
+## Scène #2 : Jeu
+
+### Conducteur
 ![](./img/conducteur.png)
 ![](./img/physiqueconducteur.png)
 
@@ -34,17 +55,18 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 - Le son de la voiture.
 - Le ding lorsque le mot écrit est correct.
 
-### Tableau des automatisations
-| Déclenchement                            | Effet visuel                                                   | Effet sonore                                                    | Effet interactif                                                                               |
-| ---------------------------------------- | -------------------------------------------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| Passage du temps / vitesse de la voiture | De nouveaux mots apparaiisent sur l'écran de plus en plus vite | Le son de voiture devient plus fort, correspondant à la vitesse | Les mots disponibles à écrire doivent être complétés plus rapidement pour maintenir la vitesse |
+#### Tableau des automatisations
+| Déclenchement                            | Effet visuel                                                   | Effet sonore                                                     | Effet interactif                                                                               |
+| ---------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Passage du temps / vitesse de la voiture | De nouveaux mots apparaiisent sur l'écran de plus en plus vite | Le son de voiture devient plus fort, correspondant à la vitesse  | Les mots disponibles à écrire doivent être complétés plus rapidement pour maintenir la vitesse |
+| Vie basse (moins de 20pv)                | Bordure d'écran clignote rouge                                 | Ambiance stressante                                              | Envoie l'information au support                                                                |
 
-### Tableau des actions
+#### Tableau des actions
 | Verbe d’action | Condition / contexte   | Effet visuel                          | Effet sonore                    | Effet interactif                |
 | -------------- | ---------------------- | ------------------------------------- | ------------------------------- | ------------------------------- |
 | Écrire         |  Le mot correspondant  |  Feedback de clavier sur l'interface  |  Ding quand le mot est correct  |  La voiture continue à avancer  |
 
-## Scène #2 : Tireur 1
+### Tireur 1
 
 ![](./img/tireur.png)
 ![](./img/physiquetireur1.png)
@@ -57,48 +79,24 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 **Ce que l’interacteur entend :**
 - Le son de la voiture.
-- Le son des voitures de police
-- La sirène de la voiture de police
+- Le son des voitures de police.
+- La sirène de la voiture de police.
 - Le son des tirs de balles.
 
-### Tableau des automatisations
-| Déclenchement | Effet visuel                                          | Effet sonore                 | Effet interactif                                 |
-| ------------- | ----------------------------------------------------- | ---------------------------- | ------------------------------------------------ |
-| Temps         | Un véhicule ennemi monte au niveau du véhicule joueur | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé |
+#### Tableau des automatisations
+| Déclenchement              | Effet visuel                                          | Effet sonore                 | Effet interactif                                 |
+| -------------------------- | ----------------------------------------------------- | ---------------------------- | ------------------------------------------------ |
+| Temps                      | Un véhicule ennemi monte au niveau du véhicule joueur | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé |
+| Vie basse (moins de 20pv)  | Bordure d'écran clignote rouge                        | Ambiance stressante          | Envoie l'information au support                  |
 
-### Tableau des actions
+#### Tableau des actions
 | Verbe d’action | Condition / contexte   | Effet visuel                                             | Effet sonore                                        | Effet interactif                          |
 | -------------- | ---------------------- | -------------------------------------------------------- | --------------------------------------------------- | ----------------------------------------- |
 | Tirer          |  Sur les cibles        |  La voiture de police correspondante s'arrête / explose  |  Son de tir et son de toucher la voiture si touché  |  La voiture du joueur continue à avancer  |
 
-## Scène #3 : Tireur 2
+Le tireur 2 dispose de la même scène que le tireur 1 de l'autre côté.
 
-![](./img/tireur.png)
-![](./img/physiquetireur2.png)
-
-**Ce que l’interacteur voit :**
-- Son arme (en réel, pointeur).
-- La projection avec l'interface (pv, munitions) et la route.
-- La route de côté (vue siège passager) dans la projection.
-- Les voitures de police (ennemis) dans la projection.
-
-**Ce que l’interacteur entend :**
-- Le son de la voiture.
-- Le son des voitures de police
-- La sirène de la voiture de police
-- Le son des tirs de balles.
-
-### Tableau des automatisations
-| Déclenchement | Effet visuel                                          | Effet sonore                 | Effet interactif                                 |
-| ------------- | ----------------------------------------------------- | ---------------------------- | ------------------------------------------------ |
-| Temps         | Un véhicule ennemi monte au niveau du véhicule joueur | Des sons de sirène de police | Un véhicule ennemi est en jeu et peut être ciblé |
-
-### Tableau des actions
-| Verbe d’action | Condition / contexte   | Effet visuel                                             | Effet sonore                                        | Effet interactif                          |
-| -------------- | ---------------------- | -------------------------------------------------------- | --------------------------------------------------- | ----------------------------------------- |
-| Tirer          |  Sur les cibles        |  La voiture de police correspondante s'arrête / explose  |  Son de tir et son de toucher la voiture si touché  |  La voiture du joueur continue à avancer  |
-
-## Scène #4 : Support
+### Support
 
 ![](./img/physiquesupport.png)
 
@@ -110,13 +108,13 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 - Le son de la voiture.
 - Un ding lorsque les munitions/soins sont reçu par les autre joueurs.
 
-### Tableau des automatisations
+#### Tableau des automatisations
 | Déclenchement | Effet visuel | Effet sonore | Effet interactif |
 | ------------- | ------------ | ------------ | ---------------- |
 |               |              |              |                  |
 
-### Tableau des actions
-| Verbe d’action      | Condition / contexte                  | Effet visuel                                                                  | Effet sonore                                                           | Effet interactif                                   |
-| ------------------- | ------------------------------------- | ----------------------------------------------------------------------------- | ---------------------------------------------------------------------- | -------------------------------------------------- |
+#### Tableau des actions
+| Verbe d’action      | Condition / contexte                  | Effet visuel                                             | Effet sonore                                                                                | Effet interactif                                   |
+| ------------------- | ------------------------------------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------- |
 | Déposer soin        |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les PVs du joueur correspondant augmentent        |
 | Déposer munitions   |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les munitions du joueur correspondant augmentent  |
