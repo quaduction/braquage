@@ -96,16 +96,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | -------------- | ---------------------- | -------------------------------------------------------- | --------------------------------------------------- | ----------------------------------------- |
 | Tirer          |  Sur les cibles        |  La voiture de police correspondante s'arrête / explose  |  Son de tir et son de toucher la voiture si touché  |  La voiture du joueur continue à avancer  |
 
-<<<<<<< HEAD
 Le tireur 2 dispose de la même scène que le tireur 1 de l'autre côté.
-=======
-
-### Tableau des actions
-| Verbe d’action  | Condition / contexte  | Effet visuel                                             | Effet sonore                                        | Effet interactif                          |
-| --------------- | --------------------- | -------------------------------------------------------- | --------------------------------------------------- | ----------------------------------------- |
-| Tirer           |  Sur les cibles       |  La voiture de police correspondante s'arrête / explose  |  Son de tir et son de toucher la voiture si touché  |  La voiture du joueur continue à avancer  |
-
->>>>>>> 4b63ea8 (Mise en page refaite)
 
 ### Support
 
@@ -128,9 +119,4 @@ Le tireur 2 dispose de la même scène que le tireur 1 de l'autre côté.
 | Verbe d’action      | Condition / contexte                  | Effet visuel                                             | Effet sonore                                                                                | Effet interactif                                   |
 | ------------------- | ------------------------------------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------- |
 | Déposer soin        |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les PVs du joueur correspondant augmentent        |
-<<<<<<< HEAD
 | Déposer munitions   |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les munitions du joueur correspondant augmentent  |
-=======
-| Déposer munitions   |  Sur la table du joueur correspondant |  L'interface du joueur correspondant tourne au vert et revient à la normale.  |  Un ding lorsque les munitions/soins sont reçu par les autre joueurs.  |  Les munitions du joueur correspondant augmentent  |
-
->>>>>>> 4b63ea8 (Mise en page refaite)
