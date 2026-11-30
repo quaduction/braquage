@@ -69,7 +69,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 ### Tireur 1
 
 ![](./img/tireur.png)
-![](./img/physiquetireur1.png)
+![](./img/physiquetireur.png)
 
 **Ce que l’interacteur voit :**
 - Son arme (en réel, pointeur).
