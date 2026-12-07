@@ -7,12 +7,17 @@
 - 2 Manettes de Wii
 - 2 Projecteurs
 - 2 Haut parleurs
+- 3 Kinnect
+- 12 plaques de bois peinturé (Code QR)
+- 
 
 <!--
 To add
 4 tables, messures
 4 chose soutenir siege - Chose bois
 Petit cubes, messures, quantités
+Cables
+Composantes électroniques
 -->
 
 ## Logiciels
@@ -34,10 +39,12 @@ Plans d'implantation 2D et 3D
 -->
 
 ## Budget
-**Fourni par le collège | 0$ **
+**Fourni par le collège | 0$**
 - 2 Projecteurs
 - 2 Haut parleurs
+- 3 Kinnect
 - Câbles et composantes électroniques
+
 
 **Achat à planifier | $**
   <!--
@@ -45,7 +52,9 @@ Plans d'implantation 2D et 3D
 - 4 sièges de voiture | $
 - 2 Wii Motion Plus Gun | $
 - 2 Manettes de Wii | $
+
 4 tables, messures | $
 4 chose soutenir siege - Chose bois | $
-Petit cubes, messures, quantités | $
+16 plaques de bois | 35$
+Peintures | $
 -->
