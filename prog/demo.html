@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Braquage: démo conducteur</title>
+    <style>
+        body {
+            margin: 0;
+            background: #000;
+            color: #fff;
+            font-family: "Courier New", monospace;
+            overflow: hidden;
+        }
+
+        canvas {
+            display: block;
+        }
+
+        #stats {
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            font-size: 20px;
+            text-shadow: 0 0 8px #000;
+            letter-spacing: 1px;
+        }
+
+        #typing {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 26px;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 14px 24px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            letter-spacing: 2px;
+            max-width: 90%;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+
+        #typing .ok {
+            color: #8fe38f;
+        }
+
+        #typing .cur {
+            background: #fff;
+            color: #000;
+        }
+
+        #typing .pend {
+            color: #666;
+        }
+
+        #typing.wrong {
+            border-color: #f44;
+        }
+
+        #hint {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 14px;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="game"></canvas>
+    <div id="stats">VITESSE <span id="spd">0</span> km/h &nbsp;·&nbsp; WPM <span id="wpm">0</span></div>
+    <div id="hint">tapez</div>
+    <div id="typing"></div>
+
+    <script>
+        const canvas = document.getElementById("game");
+        const ctx = canvas.getContext("2d");
+        function resize() { canvas.width = innerWidth; canvas.height = innerHeight; }
+        addEventListener("resize", resize); resize();
+
+        //
+        // Typing
+        //
+        const sentences = [
+            "MOTEUR_CONFORME=false contrôle-principal --rwmplacer",
+            "SURCHARGE_BIOMÉTRIQUE :: FORCER_ARRÊT(implant_roteur) --majeur",
+            "extraire-flux --noeud=09 > DUMP(/raw/memory)",
+            "masquer message diagnostique chassis",
+            "PURGER_CACHE=true calibrer optique --actif",
+            "ROMPRE_CONNEXION && EFFACER_JOURNAUX --profondeur=max",
+        ];
+        let cur = 0, typed = "", charTimes = [], lastWrong = 0;
+        const typingEl = document.getElementById("typing");
+
+        function pickNext() { cur = (cur + 1) % sentences.length; }
+        function wpm() {
+            const now = performance.now();
+            charTimes = charTimes.filter(t => now - t < 5000);
+            if (!charTimes.length) return 0;
+            return Math.round((charTimes.length / 5) * 12); // chars/5s * 12 = wpm (5 chars per word)
+        }
+
+        function renderTyping() {
+            const s = sentences[cur];
+            let html = "";
+            for (let i = 0; i < s.length; i++) {
+                const ch = s[i] === " " ? "&nbsp;" : s[i];
+                let cls = "pend";
+                if (i < typed.length) cls = "ok";
+                else if (i === typed.length) cls = "cur";
+                html += `<span class="${cls}">${ch}</span>`;
+            }
+            typingEl.innerHTML = html;
+            typingEl.classList.toggle("wrong", performance.now() - lastWrong < 200);
+        }
+
+        addEventListener("keydown", e => {
+            if (e.key.length !== 1) return;
+            e.preventDefault();
+            const expected = sentences[cur][typed.length];
+            if (e.key === expected) {
+                typed += e.key;
+                charTimes.push(performance.now());
+                if (typed.length === sentences[cur].length) { typed = ""; pickNext(); }
+            } else {
+                lastWrong = performance.now();
+            }
+            renderTyping();
+        });
+        renderTyping();
+
+        // 
+        // Driving
+        //
+        let speed = 0, targetSpeed = 0, scrollOffset = 0;
+        const MAX_SPEED = 1.2; // scroll units per ms at max wpm
+
+        // R=roadside posts
+        const posts = [];
+        for (let i = 0; i < 24; i++) posts.push({ z: i * 60 });
+
+        let lastT = performance.now();
+        function loop(now) {
+            const dt = now - lastT; lastT = now;
+
+            // map typing speed to target speed
+            const w = wpm();
+            targetSpeed = Math.min(w / 80, 1) * MAX_SPEED;
+            speed += (targetSpeed - speed) * 0.08;
+            scrollOffset = (scrollOffset + speed * dt * 0.01) % 1;
+
+            document.getElementById("spd").textContent = Math.round(speed / MAX_SPEED * 220);
+            document.getElementById("wpm").textContent = w;
+
+            draw();
+            requestAnimationFrame(loop);
+        }
+
+        function draw() {
+            const W = canvas.width, H = canvas.height;
+            const horizon = H * 0.48;
+
+            // sky
+            const sky = ctx.createLinearGradient(0, 0, 0, horizon);
+            sky.addColorStop(0, "#1a1040");
+            sky.addColorStop(0.5, "#6b2a5c");
+            sky.addColorStop(1, "#ff8855");
+            ctx.fillStyle = sky; ctx.fillRect(0, 0, W, horizon);
+
+            // sun
+            ctx.fillStyle = "#ffe0a0";
+            ctx.beginPath();
+            ctx.arc(W / 2, horizon - 10, 60, 0, Math.PI * 2);
+            ctx.fill();
+
+            // ground
+            ctx.fillStyle = "#1e3a12";
+            ctx.fillRect(0, horizon, W, H - horizon);
+
+            // road: from horizon down (far -> near)
+            const strips = 80;
+            const stripH = (H - horizon) / strips;
+            for (let i = 0; i < strips; i++) {
+                const t = i / strips; // 0 horizon, 1 bottom
+                const y = horizon + i * stripH;
+                const roadW = t * W * 0.75;
+
+                // alternating road bands
+                const band = Math.floor(t * 25 + scrollOffset * 25) % 2;
+                ctx.fillStyle = band ? "#3a3a3a" : "#454545";
+                ctx.fillRect(W / 2 - roadW / 2, y, roadW, stripH + 1);
+
+                // grass stripes on sides
+                const grassBand = Math.floor(t * 25 + scrollOffset * 25) % 2;
+                ctx.fillStyle = grassBand ? "#1e3a12" : "#264a18";
+                ctx.fillRect(0, y, W / 2 - roadW / 2, stripH + 1);
+                ctx.fillRect(W / 2 + roadW / 2, y, W, stripH + 1);
+
+                // road edge lines
+                if (t > 0.05) {
+                    ctx.fillStyle = "#ddd";
+                    const edgeW = Math.max(1, t * 4);
+                    ctx.fillRect(W / 2 - roadW / 2 - edgeW, y, edgeW, stripH + 1);
+                    ctx.fillRect(W / 2 + roadW / 2, y, edgeW, stripH + 1);
+                }
+
+                // dashed center line
+                const dash = Math.floor(t * 30 + scrollOffset * 30) % 2;
+                if (dash === 0 && t > 0.03) {
+                    ctx.fillStyle = "#fff";
+                    const dw = Math.max(2, t * 14);
+                    ctx.fillRect(W / 2 - dw / 2, y, dw, stripH + 1);
+                }
+            }
+
+            // roadside posts
+            const maxZ = 1440;
+            for (const p of posts) {
+                p.z -= speed * (lastT - performance.now() + (performance.now() - lastT)) * 0.01; // handled via scroll
+                // TODO actually simpler: compute screen t from post z
+            }
+            // simpler post rendering using scrollOffset as phase
+            for (let i = 0; i < 18; i++) {
+                const phase = ((i / 18) + scrollOffset) % 1;
+                const t = phase; // 0 horizon, 1 bottom
+                const y = horizon + t * (H - horizon);
+                const roadW = t * W * 0.75;
+                const postH = t * 70;
+                const postW = Math.max(2, t * 10);
+                const sideOff = roadW / 2 + t * 40;
+                if (postH < 3) continue;
+                ctx.fillStyle = "#d9c89a";
+                ctx.fillRect(W / 2 - sideOff - postW / 2, y - postH, postW, postH);
+                ctx.fillRect(W / 2 + sideOff - postW / 2, y - postH, postW, postH);
+                // Red reflector
+                ctx.fillStyle = "#c33";
+                const rh = Math.max(1, postH * 0.2);
+                ctx.fillRect(W / 2 - sideOff - postW / 2, y - postH * 0.6, postW, rh);
+                ctx.fillRect(W / 2 + sideOff - postW / 2, y - postH * 0.6, postW, rh);
+            }
+
+            // dashboard hint flash
+            if (performance.now() - lastWrong < 200) {
+                ctx.fillStyle = "rgba(255,60,60,0.08)";
+                ctx.fillRect(0, 0, W, H);
+            }
+        }
+
+        requestAnimationFrame(loop);
+    </script>
+</body>
+
+</html>
