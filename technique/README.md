@@ -1,23 +1,23 @@
 # Technique
 
 ## Équipements
-- 4 sièges de voiture (Peu importe le modèle)  <!-- Add modèle ou précision?-->
-- 16 plaques de bois 30cm x 30cm peinturé (Code QR)
-- 4 tables d'appoint
-- 4 support de sièges en bois <!-- Add messure--> 
-- Cube vide <!-- Add messure + percé-->
+- 4 sièges de voiture (Peu importe le modèle)  <!-- Add modèle ou précision?--> | $
+- 16 plaques de bois 30cm x 30cm peinturé (Code QR) | 35$
+- 4 tables d'appoint | 60$
+- 4 support de sièges en bois <!-- Add messure-->  | $ <!-- Add prix-->
+- Boîte de rangement 24x32x15cm | 25$
 
-- Ordinateur <!-- Add everything. carte graphique et de son-->
-- Un clavier d'ordinateur QWERTY
-- 3 Projecteurs <!-- Add modèle-->
-- 2 Haut parleurs <!-- Add modèle-->
-- 3 Kinnect <!-- Add modèle-->
-- Lights en générale <!-- A modifer fully -->
-- Rod lumineux <!-- Changer nom et modèle, a voir si sac de sable-->
-- 2 Wii Motion Plus Gun
-- 2 Manettes de Wii
-- Cables <!-- Add all when synoptique done-->
-- Composantes électroniques <!-- Add all-->
+- Ordinateur, Carte graphique rtx 2070 | 0$
+- Un clavier d'ordinateur QWERTY | 0$
+- 3 Projecteurs, Epson powerlite 90u | 0$
+- 2 Haut parleurs, Genelec 8020D | 0$
+- 3 Kinnect V2 | 0$
+- Tube leds, 9.5 pouces (Custom) | 0$
+- 2 Wii Motion Plus Gun | 115$
+- 2 Manettes de Wii | 30$
+- Cables <!-- Add all when synoptique done--> | $ <!-- Add prix-->
+- Composantes électroniques <!-- Add all--> | $ <!-- Add prix-->
+- Carte de son externe, U-PHORIA UMC404HD | 0$
 
 ## Logiciels
 **Moteur de jeu**
