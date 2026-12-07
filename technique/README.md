@@ -1,29 +1,28 @@
 # Technique
 
-## Équipements
+## Équipements 
+
+| Équipement                                        | Utilisation |
+| ------------------------------------------------- | ----------- |
+| 4 sièges de voiture usagé                         | Indique les places et les  stations des joueurs |
+| Contre-plaqué 1/4 pouces x 4 pied x 8 pied        | Pour stabiliser les sièges de voiture au sol |
+| 16 plaques de bois 30cm x 30cm peinturé (Code QR) | Porte les QR pouvant guérir les joueurs |
+| 4 tables d'appoint                                | Permet d'avoir une surface pour déposer les plaques avec les codes QR |
+| Boîte de rangement 24x32x15cm                     | Tourner à l'envers permet de cacher les composantes de l'ordinateur |
+
 | Équipement                              | Utilisation |
 | --------------------------------------- | ----------- |
-| Ordinateur, Carte graphique rtx 2070    | 0$   |
-| Un clavier d'ordinateur QWERTY          | 0$   |
-| 3 Projecteurs, Epson powerlite 90u      | 0$   |
-| 2 Haut parleurs, Genelec 8020D          | 0$   |
-| 3 Kinnect V2                            | 0$   |
-| Tube leds, 9.5 pouces (Custom)          | 0$   |
-| Câbles                                  | 0$   |
-| Composantes électroniques               | 0$   |
-| Carte de son externe, U-PHORIA UMC404HD | 0$   |
-
-- Ordinateur, Carte graphique rtx 2070
-- Un clavier d'ordinateur QWERTY
-- 3 Projecteurs, Epson powerlite 90u
-- 2 Haut parleurs, Genelec 8020D
-- 3 Kinnect V2
-- Tube leds, 9.5 pouces (Custom)
-- 2 Wii Motion Plus Gun
-- 2 Manettes de Wii
-- Câbles <!-- Add all when synoptique done-->
-- Composantes électroniques <!-- Add all-->
-- Carte de son externe, U-PHORIA UMC404HD
+| Ordinateur, Carte graphique rtx 2070    | Permet le fonctionnement du moteur de jeu |
+| Un clavier d'ordinateur QWERTY          | Permet d'écrire les mots demandés au conducteur |
+| 3 Projecteurs, Epson powerlite 90u      |  |
+| 2 Haut parleurs, Genelec 8020D          |  |
+| 3 Kinnect V2                            |   |
+| Tube leds, 9.5 pouces (Custom)          |   |
+| 2 Wii Motion Plus Gun                   |  |
+| 2 Manettes de Wii                       |   |
+| Câbles                                  |   |
+| Composantes électroniques               |   |
+| Carte de son externe, U-PHORIA UMC404HD |   |
 
 ## Logiciels
 | Moteur de jeu                           |
