@@ -46,7 +46,6 @@ Plans d'implantation 2D et 3D
 
 ## Budget
 **Fourni par le collège | 0$**
-## Équipements
 - Ordinateur, Carte graphique rtx 2070 | 0$
 - Un clavier d'ordinateur QWERTY | 0$
 - 3 Projecteurs, Epson powerlite 90u | 0$
