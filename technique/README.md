@@ -1,24 +1,23 @@
 # Technique
 
 ## Équipements
+- 4 sièges de voiture (Peu importe le modèle)  <!-- Add modèle ou précision?-->
+- 16 plaques de bois 30cm x 30cm peinturé (Code QR)
+- 4 tables d'appoint
+- 4 support de sièges en bois <!-- Add messure--> 
+- Cube vide <!-- Add messure + percé-->
+
+- Ordinateur <!-- Add everything. carte graphique et de son-->
 - Un clavier d'ordinateur QWERTY
-- 4 sièges de voiture (Peu importe le modèle)
+- 3 Projecteurs <!-- Add modèle-->
+- 2 Haut parleurs <!-- Add modèle-->
+- 3 Kinnect <!-- Add modèle-->
+- Lights en générale <!-- A modifer fully -->
+- Rod lumineux <!-- Changer nom et modèle, a voir si sac de sable-->
 - 2 Wii Motion Plus Gun
 - 2 Manettes de Wii
-- 2 Projecteurs
-- 2 Haut parleurs
-- 3 Kinnect
-- 12 plaques de bois peinturé (Code QR)
-- 
-
-<!--
-To add
-4 tables, messures
-4 chose soutenir siege - Chose bois
-Petit cubes, messures, quantités
-Cables
-Composantes électroniques
--->
+- Cables <!-- Add all when synoptique done-->
+- Composantes électroniques <!-- Add all-->
 
 ## Logiciels
 **Moteur de jeu**
@@ -30,6 +29,12 @@ Composantes électroniques
 **Transfer de données**
 - Pure data
 
+**Contrôle de lumière**
+- QLC+
+
+**Projections**
+- OBS <!-- Ou arduino?-->
+
 ## Synoptique
 
 ## Plans
@@ -40,21 +45,17 @@ Plans d'implantation 2D et 3D
 
 ## Budget
 **Fourni par le collège | 0$**
-- 2 Projecteurs
+- 3 Projecteurs
 - 2 Haut parleurs
 - 3 Kinnect
 - Câbles et composantes électroniques
-
+- Un clavier d'ordinateur QWERTY | $
 
 **Achat à planifier | $**
-  <!--
-- Un clavier d'ordinateur QWERTY | $
-- 4 sièges de voiture | $
-- 2 Wii Motion Plus Gun | $
-- 2 Manettes de Wii | $
+  <!----> 
 
-4 tables, messures | $
-4 chose soutenir siege - Chose bois | $
-16 plaques de bois | 35$
-Peintures | $
+- 4 tables d'appoint | 60$
+- 16 plaques de bois 30cm x 30cm peinturé (Code QR)| 35$
+Peintures noir | $
+Peintures blanche | $
 -->
