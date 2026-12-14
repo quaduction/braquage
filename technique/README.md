@@ -78,14 +78,14 @@
 
 ## Plans
 #### Plans 2D
-![Plan 2D](img/plan_2d.png)
-![Plan 2D](img/plan_2d_sketchup.png)
+![](img/plan_2d.png)
+![](img/plan_2d_sketchup.png)
 
 #### Plans 3D
-![Plan 2D](img/plan_3d_devant_haut.png)
-![Plan 2D](img/plan_3d_devant.png)
-![Plan 2D](img/plan_3d_derriere_gauche.png)
-![Plan 2D](img/plan_3d_derriere_droite.png)
+![](img/plan_3d_devant_haut.png)
+![](img/plan_3d_devant.png)
+![](img/plan_3d_derriere_gauche.png)
+![](img/plan_3d_derriere_droite.png)
 
 #### Fichier skp du plan 3D
 [Lien vers le skp](skp/)
