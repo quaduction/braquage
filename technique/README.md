@@ -10,19 +10,20 @@
 | 4 tables d'appoint                                | Permet d'avoir une surface pour déposer les plaques avec les codes QR |
 | Boîte de rangement 24x32x15cm                     | Tourner à l'envers permet de cacher les composantes de l'ordinateur |
 
-| Équipement                              | Utilisation |
-| --------------------------------------- | ----------- |
-| Ordinateur, Carte graphique rtx 2070    | Permet le fonctionnement du moteur de jeu |
-| Un clavier d'ordinateur QWERTY          | Permet d'écrire les mots demandés au conducteur |
-| 3 Projecteurs, Epson powerlite 90u      |  |
-| 2 Haut parleurs, Genelec 8020D          |  |
-| 3 Kinnect V2                            |   |
-| Tube leds, 9.5 pouces (Custom)          |   |
-| 2 Wii Motion Plus Gun                   |  |
-| 2 Manettes de Wii                       |   |
-| Câbles                                  |   |
-| Composantes électroniques               |   |
-| Carte de son externe, U-PHORIA UMC404HD |   |
+| Équipement électronique                         | Utilisation |
+| ----------------------------------------------- | ------------ |
+| Ordinateur, Carte graphique rtx 2070            | Permet le fonctionnement du moteur de jeu |
+| Un clavier d'ordinateur QWERTY                  | Permet d'écrire les mots demandés au conducteur |
+| 3 Projecteurs, Epson powerlite 90u              | Permet de projeter la scène Unity des joueurs distincts |
+| 2 Haut parleurs, Genelec 8020D                  | Permet de projeter le son de la scène Unity |
+| 3 Kinnect V2                                    | Permet de détecter les codes QR |
+| 4 Tube LED 9.5 pouces (Custom)                  | Permet d'avoir de la lumière dans la pièce |
+| 4 Connecteur sphérique fileté multidirectionnel | Permet de faire tenir les tubes LED verticalement  |
+| 2 Wii Motion Plus Gun                           | Permet de détecter l'emplacement du tir du tireur |
+| 2 Manettes de Wii                               | Permet de détecter l'emplacement du tir du tireur  |
+| Câbles                                          | ---------  |
+| Composantes électroniques                       | ---------  |
+| Carte de son externe, U-PHORIA UMC404HD         | Permet de traiter le son |
 
 ## Logiciels
 | Moteur de jeu                           |
@@ -50,23 +51,26 @@
 ## Plans
 
 <!--
-Plans d'implantation 2D et 3D
+![Plan 2D](images/)
+![Plan 3D](images/)
 -->
 
 ## Budget
 
 #### Fourni par le collège | 0$
-| Équipement                              | Prix |
-| --------------------------------------- | ---- |
-| Ordinateur, Carte graphique rtx 2070    | 0$   |
-| Un clavier d'ordinateur QWERTY          | 0$   |
-| 3 Projecteurs, Epson powerlite 90u      | 0$   |
-| 2 Haut parleurs, Genelec 8020D          | 0$   |
-| 3 Kinnect V2                            | 0$   |
-| Tube leds, 9.5 pouces (Custom)          | 0$   |
-| Câbles                                  | 0$   |
-| Composantes électroniques               | 0$   |
-| Carte de son externe, U-PHORIA UMC404HD | 0$   |
+| Équipement                                      | Prix |
+| ----------------------------------------------- | ---- |
+| Ordinateur, Carte graphique rtx 2070            | 0$   |
+| Un clavier d'ordinateur QWERTY                  | 0$   |
+| 3 Projecteurs, Epson powerlite 90u              | 0$   |
+| 2 Haut parleurs, Genelec 8020D                  | 0$   |
+| 3 Kinnect V2                                    | 0$   |
+| Tube leds, 9.5 pouces (Custom)                  | 0$   |
+| 4 Connecteur sphérique fileté multidirectionnel | 0$   |
+| Câbles                                          | 0$   |
+| Composantes électroniques                       | 0$   |
+| Carte de son externe, U-PHORIA UMC404HD         | 0$   |
+
 
 #### Achats à planifier | Prix 789$
 | Équipement                                        | Prix | Lien |
